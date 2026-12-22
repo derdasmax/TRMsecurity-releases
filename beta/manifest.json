@@ -1,0 +1,23 @@
+{
+  "product": "TRMsecurity",
+  "version": "0.3.2",
+  "channel": "stable",
+  "min_version": "0.1.0",
+  "expires": 1829479824,
+  "serial": 1797943824,
+  "package_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-0.3.2.trmpkg",
+  "package_sha256": "d0b157616ee2b783e362c07c07f62a655cabba7aa0e9bfada4c51913b333d4d9",
+  "package_size": 34622569,
+  "rollout_percent": 100,
+  "changelog": [
+    {
+      "title": "Automatische Updates",
+      "detail": "Ab dieser Version holt sich TRMsecurity neue Versionen selbst. Jedes Update ist signiert und wird vor der Installation geprüft.",
+      "icon": "refresh"
+    }
+  ],
+  "kernel_driver_changed": false,
+  "installer_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-Setup-0.3.2.exe",
+  "installer_sha256": "99efe220252996b1f8c7528c66c9f031dcdadb1ec24ee4d71c27df57fde2a76e",
+  "installer_size": 10340395
+}

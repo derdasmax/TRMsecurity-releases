@@ -1,0 +1,4 @@
+d0b157616ee2b783e362c07c07f62a655cabba7aa0e9bfada4c51913b333d4d9  TRMsecurity-0.3.2.trmpkg
+99efe220252996b1f8c7528c66c9f031dcdadb1ec24ee4d71c27df57fde2a76e  TRMsecurity-Setup-0.3.2.exe
+ac36f79695db9f7293df3afe189902c2f6c3141c2cdef454e75596886aab67fa  manifest.json
+861b15bec3ca7b6df601b77d0b81ff80215c17088fcaa3cb0591c27103f96ca8  manifest.json.minisig
