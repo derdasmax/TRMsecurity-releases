@@ -1,28 +1,48 @@
 {
   "product": "TRMsecurity",
-  "version": "0.3.3",
+  "version": "2.0.0",
   "channel": "stable",
   "min_version": "0.1.0",
-  "expires": 1829579910,
-  "serial": 1798043910,
-  "package_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-0.3.3.trmpkg",
-  "package_sha256": "1e4350936469118a3213ec37496b4fea8a399edb364585d8e34f52eae218e9df",
-  "package_size": 35212905,
+  "expires": 1829776043,
+  "serial": 1798240043,
+  "package_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-2.0.0.trmpkg",
+  "package_sha256": "43f5f826739561eb9ba377916cdddbbc2ddf074f2ab29a8388574fc818178219",
+  "package_size": 23224275,
   "rollout_percent": 100,
   "changelog": [
     {
-      "title": "Programmfenster repariert",
-      "detail": "In 0.3.2 zeigte das Fenster nur „localhost hat die Verbindung verweigert“. Die Oberfläche ist jetzt wieder fest eingebaut.",
+      "title": "Neue App",
+      "detail": "Alles ist aufgeräumt: Übersicht, Schutz, Gerät und Verlauf. Eine Prüfung startet mit einem Klick, die Einrichtung hat nur noch drei Schritte.",
+      "icon": "list"
+    },
+    {
+      "title": "Eigene Erkennung",
+      "detail": "TRMsecurity erkennt Schadsoftware jetzt mit eigenen Prüfungen: bekannte Schädlinge, Muster, Skript-Analyse und ein gelerntes Modell. Alles läuft nur auf deinem PC.",
+      "icon": "shield"
+    },
+    {
+      "title": "Weniger Fehlalarme",
+      "detail": "Ein einzelnes schwaches Merkmal stört dich nie mehr. „Fehlalarm melden“ nimmt eine Datei sofort aus der Erkennung.",
+      "icon": "bell"
+    },
+    {
+      "title": "Klare Gründe",
+      "detail": "Der Verlauf zeigt bei jedem Fund, was welche Prüfung gesehen hat und wie sicher das Urteil ist.",
+      "icon": "list"
+    },
+    {
+      "title": "Erkennung wird einzeln aktualisiert",
+      "detail": "Neue Muster kommen jetzt ohne App-Update, geprüft und mit Weg zurück.",
       "icon": "refresh"
     },
     {
-      "title": "Weniger Fehlalarme bei Quarantäne",
-      "detail": "Hält Microsoft Defender eine erkannte Datei gerade offen, meldet TRMsecurity nicht mehr „Quarantäne fehlgeschlagen“, sondern entfernt sie trotzdem.",
-      "icon": "shield"
+      "title": "Neues Logo",
+      "detail": "In App, Infobereich, Meldungen und Installer.",
+      "icon": "zap"
     }
   ],
   "kernel_driver_changed": false,
-  "installer_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-Setup-0.3.3.exe",
-  "installer_sha256": "bf752b324b021f10b9b656ee133bff3a37b58132484060d49fd858fceeafcd3a",
-  "installer_size": 10949977
+  "installer_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-Setup-2.0.0.exe",
+  "installer_sha256": "bf48549334e6bdc978a0b831bff7b05c38d9b31b8a227d11de058237877d3c03",
+  "installer_size": 7921848
 }
