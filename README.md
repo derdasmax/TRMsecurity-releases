@@ -1,17 +1,14 @@
 # TRMsecurity – Downloads
 
-**Aktuelle Version: 2.0.0**
+**Aktuelle Version: 2.0.1**
 
-➡️ **[Installer herunterladen (TRMsecurity-Setup-2.0.0.exe)](https://github.com/derdasmax/TRMsecurity-releases/raw/main/stable/TRMsecurity-Setup-2.0.0.exe)**
+➡️ **[Installer herunterladen (TRMsecurity-Setup-2.0.1.exe)](https://github.com/derdasmax/TRMsecurity-releases/raw/main/stable/TRMsecurity-Setup-2.0.1.exe)**
 
 Einmal installieren – danach holt sich TRMsecurity neue Versionen automatisch (signiert und geprüft).
 
-## Neu in 2.0.0
-- **Neue App** – Alles ist aufgeräumt: Übersicht, Schutz, Gerät und Verlauf. Eine Prüfung startet mit einem Klick, die Einrichtung hat nur noch drei Schritte.
-- **Eigene Erkennung** – TRMsecurity erkennt Schadsoftware jetzt mit eigenen Prüfungen: bekannte Schädlinge, Muster, Skript-Analyse und ein gelerntes Modell. Alles läuft nur auf deinem PC.
-- **Weniger Fehlalarme** – Ein einzelnes schwaches Merkmal stört dich nie mehr. „Fehlalarm melden“ nimmt eine Datei sofort aus der Erkennung.
-- **Klare Gründe** – Der Verlauf zeigt bei jedem Fund, was welche Prüfung gesehen hat und wie sicher das Urteil ist.
-- **Erkennung wird einzeln aktualisiert** – Neue Muster kommen jetzt ohne App-Update, geprüft und mit Weg zurück.
-- **Neues Logo** – In App, Infobereich, Meldungen und Installer.
+## Neu in 2.0.1
+- **Update hängt nicht mehr** – Die Anzeige „wird installiert“ blieb stehen, obwohl der Schutzdienst schon neu war. Jetzt siehst du immer den echten Stand.
+- **Neue Version startet von selbst** – Nach einem Update öffnen sich Fenster und Infobereich in der neuen Version. Vorher fehlte dafür ein Leserecht.
+- **Sicherer Weg zurück** – Startet ein Update nicht, geht es jetzt auch dann zurück, wenn du TRMsecurity mit dem Installer eingerichtet hast.
 
 Prüfsummen: [stable/SHA256SUMS.txt](stable/SHA256SUMS.txt)
