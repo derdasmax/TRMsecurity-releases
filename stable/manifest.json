@@ -1,33 +1,38 @@
 {
   "product": "TRMsecurity",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "channel": "stable",
   "min_version": "0.1.0",
-  "expires": 1829777165,
-  "serial": 1798241165,
-  "package_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-2.0.1.trmpkg",
-  "package_sha256": "706d0df1ab5569270acb5aee92793a77b6c07a76cdb824344b40c3996f1a7b43",
-  "package_size": 23237587,
+  "expires": 1829812738,
+  "serial": 1798276738,
+  "package_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-2.0.2.trmpkg",
+  "package_sha256": "5c7ae8a9f5d1e120e1e0c3b00913b017796c289fe3fd6a547e5e9cb8ac64ac18",
+  "package_size": 23298003,
   "rollout_percent": 100,
   "changelog": [
     {
-      "title": "Update hängt nicht mehr",
-      "detail": "Die Anzeige „wird installiert“ blieb stehen, obwohl der Schutzdienst schon neu war. Jetzt siehst du immer den echten Stand.",
-      "icon": "refresh"
-    },
-    {
-      "title": "Neue Version startet von selbst",
-      "detail": "Nach einem Update öffnen sich Fenster und Infobereich in der neuen Version. Vorher fehlte dafür ein Leserecht.",
+      "title": "Autostart wird wieder angezeigt",
+      "detail": "Die Liste blieb immer leer. Jetzt stehen dort alle Programme, auch die aus dem Microsoft Store, und du kannst jedes einzeln ausschalten.",
       "icon": "zap"
     },
     {
-      "title": "Sicherer Weg zurück",
-      "detail": "Startet ein Update nicht, geht es jetzt auch dann zurück, wenn du TRMsecurity mit dem Installer eingerichtet hast.",
+      "title": "Firewall-Modus schaltet sofort um",
+      "detail": "Die Auswahl reagierte erst nach Sekunden oder sprang zurück. Jetzt gilt sie gleich nach dem Klick.",
       "icon": "shield"
+    },
+    {
+      "title": "„Nachfragen“ fragt wirklich nach",
+      "detail": "Geht ein neues Programm zum ersten Mal ins Internet, kommt eine Meldung mit Blockieren, Einmal erlauben oder Immer erlauben.",
+      "icon": "shield"
+    },
+    {
+      "title": "Kleinere Fehler behoben",
+      "detail": "IPv6-Verbindungen und der Akkuzustand werden angezeigt, und Umlaute in Pfaden kommen richtig an.",
+      "icon": "refresh"
     }
   ],
   "kernel_driver_changed": false,
-  "installer_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-Setup-2.0.1.exe",
-  "installer_sha256": "4d90044579b692a4cbad52296764691105b0e811a3d5f1c77d7ec4851f68310d",
-  "installer_size": 7924129
+  "installer_url": "https://raw.githubusercontent.com/derdasmax/TRMsecurity-releases/main/stable/TRMsecurity-Setup-2.0.2.exe",
+  "installer_sha256": "58bb245856e9576dee1808c1271240941219faf5237581f5b3455cdc75adb62b",
+  "installer_size": 7946405
 }
